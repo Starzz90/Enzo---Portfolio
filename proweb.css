@@ -735,6 +735,7 @@ h1 {
   display: flex;
   width: 100%;
   justify-content: space-between;
+  gap: 5px;
 }
 .corner-top {
   display: flex;

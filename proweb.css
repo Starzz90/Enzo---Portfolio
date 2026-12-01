@@ -3037,6 +3037,9 @@ inputs:-webkit-autofill-active {
   .boxed {
     padding: 10px 10px;
   }
+  .online-stats{
+    font-size: 9px;
+  }
 }
 .online-stats {
   background-color: var(--code-background);

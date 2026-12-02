@@ -669,6 +669,22 @@ h1 {
   position: relative;
   background-color: var(--gradient);
 }
+.Project-card-c {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+  margin-top: 20px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--achievement);
+  border-radius: 10px;
+  max-height: 500px;
+  position: relative;
+  background-color: var(--gradient);
+}
 .Project-card {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
   margin-top: 15px;
@@ -707,7 +723,11 @@ h1 {
     font-size: 11px;
   }
   .Project-card-n {
-    max-height: 350px;
+    max-height: 400px;
+    margin-right: 0;
+  }
+  .Project-card-c {
+    max-height: 500px;
     margin-right: 0;
   }
 }
@@ -3324,6 +3344,7 @@ inputs:-webkit-autofill-active {
 }
 .Project-card,
 .Project-card-n,
+.Project-card-c,
 .Uni-card,
 .work-card,
 .specs-card:not(.skill-detail-card),
@@ -3393,6 +3414,7 @@ inputs:-webkit-autofill-active {
   .scroll-reveal,
   .Project-card,
   .Project-card-n,
+  .Project-card-c,
   .Uni-card,
   .work-card,
   .specs-card:not(.skill-detail-card),

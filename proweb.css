@@ -700,6 +700,12 @@ h1 {
   .left {
     font-size: 13px;
   }
+  #decision .left {
+    font-size: 11px;
+  }
+  #scholarship .right{
+    font-size: 11px;
+  }
   .Project-card-n {
     max-height: 350px;
     margin-right: 0;

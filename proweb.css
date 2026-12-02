@@ -3038,7 +3038,8 @@ inputs:-webkit-autofill-active {
     padding: 10px 10px;
   }
   .online-stats{
-    font-size: 9px;
+    font-size: smaller;
+    scale: 0.8;
   }
 }
 .online-stats {

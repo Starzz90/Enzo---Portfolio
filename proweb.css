@@ -1753,6 +1753,11 @@ h3 {
   right: 0;
   left: auto;
 }
+.stack #onshape .stack-item-tooltip {
+  --tooltip-x: -50%;
+  right: auto;
+  left: 50%;
+}
 @media (prefers-reduced-motion: reduce) {
   .image-container,
   .stack-item-tooltip {
